@@ -27,12 +27,19 @@
 
 ### [Content Factory](https://github.com/goorov2000/content-factory-showcase) · сценарии коротких видео
 
-Для бренда одежды JE LA PECHE я собрал конвейер из 12 AI-агентов. Они находят повторяющиеся приёмы в роликах и готовят сценарии. Слева видны этапы обработки. Справа продюсер может открыть сценарий и проверить план съёмки по секундам.
+Для бренда одежды JE LA PECHE я собрал конвейер из 12 AI-агентов. Они находят повторяющиеся приёмы в роликах и готовят сценарии. [К 29 июля 2026 года](https://github.com/goorov2000/content-factory-showcase#результаты) система собрала **4 588 роликов** и подготовила **87 сценариев**.
 
-<a href="https://raw.githubusercontent.com/goorov2000/content-factory-showcase/main/docs/images/dashboard-overview.png"><img width="49%" src="https://raw.githubusercontent.com/goorov2000/content-factory-showcase/main/docs/images/dashboard-overview.png" alt="Обзор Content Factory с этапами обработки роликов и очередью сценариев"></a>
-<a href="https://raw.githubusercontent.com/goorov2000/content-factory-showcase/main/docs/images/dashboard-briefs.png"><img width="49%" src="https://raw.githubusercontent.com/goorov2000/content-factory-showcase/main/docs/images/dashboard-briefs.png" alt="Сценарий с хронометражем, текстом и указаниями для съёмки"></a>
+<a href="https://raw.githubusercontent.com/goorov2000/content-factory-showcase/refs/heads/main/docs/images/dashboard-overview.png"><img width="100%" src="https://raw.githubusercontent.com/goorov2000/content-factory-showcase/refs/heads/main/docs/images/dashboard-overview.png" alt="Демонстрационная неделя в Content Factory. Обзор по темам и сценариям, темп работы команды и 15 этапов конвейера"></a>
 
-[К 29 июля 2026 года](https://github.com/goorov2000/content-factory-showcase#результаты) система собрала **4 588 роликов** и подготовила **87 сценариев**. На экранах более поздний срез от 28 сентября. Съёмки и публикации через систему не запускали.
+Для дашборда я смоделировал неделю работы команды. Съёмки и публикации через систему не запускали.
+
+<details>
+<summary>Посмотреть сценарий с планом съёмки по секундам</summary>
+
+На экране от 28 сентября 2026 года слева видна очередь сценариев, справа продюсер может проверить реплики и действия в кадре.
+
+<a href="https://raw.githubusercontent.com/goorov2000/content-factory-showcase/main/docs/images/dashboard-briefs.png"><img width="100%" src="https://raw.githubusercontent.com/goorov2000/content-factory-showcase/main/docs/images/dashboard-briefs.png" alt="Сценарий с хронометражем, текстом и указаниями для съёмки"></a>
+</details>
 
 <a name="наставник"></a>
 
