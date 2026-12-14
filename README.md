@@ -1,6 +1,6 @@
 # Григорий Говоров
 
-**Инженер по AI-автоматизации** · [Витрина в PDF](https://raw.githubusercontent.com/goorov2000/goorov2000/main/portfolio.pdf) · [Telegram](https://t.me/troechkin) · [Почта](mailto:goorov2000@gmail.com)
+**Инженер по AI-автоматизации** · [Витрина в PDF](https://raw.githubusercontent.com/goorov2000/goorov2000/refs/heads/main/portfolio.pdf) · [Telegram](https://t.me/troechkin) · [Почта](mailto:goorov2000@gmail.com)
 
 Разрабатываю приложения и AI-агентов с Claude Code и Codex. Сам собираю требования, проектирую решение, проверяю его с пользователями и отвечаю за запуск. До этого два года руководил продажами бренда одежды на Wildberries и Ozon.
 
