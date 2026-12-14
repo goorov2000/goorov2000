@@ -6,7 +6,7 @@
 
 ## Проекты
 
-[Графики смен](#смены) · [Content Factory](#сценарии) · [CoFounder](#наставник) · [_blank](#одежда) · [Бронирование](#календари) · [Прототипы](#прототипы)
+[Графики смен](#смены) · [Content Factory](#сценарии) · [CoFounder](#наставник) · [_blank](#одежда) · [Бронирование](#календари) · [Прототипы](#прототипы) · [Игра](#игра)
 
 <a name="смены"></a>
 
@@ -81,10 +81,17 @@
 
 <a href="https://raw.githubusercontent.com/goorov2000/project-lab/main/dreams/dreamtask/board.png"><img src="https://raw.githubusercontent.com/goorov2000/project-lab/main/dreams/dreamtask/board.png" width="100%" alt="Доска проекта, четыре колонки и открытая задача с комментариями"></a>
 
-### [North of Warmth](https://github.com/goorov2000/project-lab/tree/main/dreams/north-of-warmth) · браузерная игра
+<a name="игра"></a>
 
-Сделал три маршрута и гараж для улучшения фургона. На перевале сравнил два заезда с одинаковым запасом топлива. Если держать газ, фургон останавливается до финиша. С прыжками и поправкой на ветер он проходит все 520 метров.
+### [Winter is Coming](https://github.com/goorov2000/project-lab/tree/main/dreams/winter-is-coming) · браузерная игра
 
-<a href="https://raw.githubusercontent.com/goorov2000/project-lab/main/dreams/north-of-warmth/gameplay.png"><img src="https://raw.githubusercontent.com/goorov2000/project-lab/main/dreams/north-of-warmth/gameplay.png" width="100%" alt="Фургон перед препятствием на горном участке зимней трассы"></a>
+На игровом движке Phaser собрал 2D-аркаду по мотивам Севера из «Игры престолов». После первого прохождения переделал выбор героя, соединил лес, заставу и поле у Стены в одну панораму и доработал анимацию всадника.
+
+<a href="https://raw.githubusercontent.com/goorov2000/project-lab/main/dreams/winter-is-coming/winter-menu.png"><img width="49%" src="https://raw.githubusercontent.com/goorov2000/project-lab/main/dreams/winter-is-coming/winter-menu.png" alt="Выбор героя в Winter is Coming"></a>
+<a href="https://raw.githubusercontent.com/goorov2000/project-lab/main/dreams/winter-is-coming/knight-cart-swing.webp"><img width="49%" src="https://raw.githubusercontent.com/goorov2000/project-lab/main/dreams/winter-is-coming/knight-cart-swing.webp" alt="Рыцарь у обгоревшей телеги на заставе"></a>
+<a href="https://raw.githubusercontent.com/goorov2000/project-lab/main/dreams/winter-is-coming/knight-stone.webp"><img width="49%" src="https://raw.githubusercontent.com/goorov2000/project-lab/main/dreams/winter-is-coming/knight-stone.webp" alt="Прыжок у Стены"></a>
+<a href="https://raw.githubusercontent.com/goorov2000/project-lab/main/dreams/winter-is-coming/knight-victory.webp"><img width="49%" src="https://raw.githubusercontent.com/goorov2000/project-lab/main/dreams/winter-is-coming/knight-victory.webp" alt="Финиш у ворот и награда за путь"></a>
+
+[Галоп рыцаря со звуком · MP4](https://raw.githubusercontent.com/goorov2000/project-lab/main/dreams/winter-is-coming/knight-gallop.mp4) · [Панорама маршрута и проверка игры](https://github.com/goorov2000/project-lab/tree/main/dreams/winter-is-coming#как-устроен-маршрут)
 
 [Другие прототипы и разборы](https://github.com/goorov2000/project-lab) · [Каталог, заявки и сверка остатков в 1С](https://github.com/goorov2000/project-lab/tree/main/everest) · [К началу](#проекты)
