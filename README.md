@@ -75,17 +75,17 @@
 <a href="https://raw.githubusercontent.com/goorov2000/souz-pribor-ai/main/docs/screenshots/overview.png"><img src="https://raw.githubusercontent.com/goorov2000/souz-pribor-ai/main/docs/screenshots/overview.png" width="49%" alt="Слева характеристики манометра, справа черновик карточки"></a>
 <a href="https://raw.githubusercontent.com/goorov2000/souz-pribor-ai/main/docs/screenshots/needs-data.png"><img src="https://raw.githubusercontent.com/goorov2000/souz-pribor-ai/main/docs/screenshots/needs-data.png" width="49%" alt="Помощник объясняет, какие сведения нужно уточнить"></a>
 
-### [DreamTask](https://github.com/goorov2000/project-lab/tree/main/dreams/dreamtask) · трекер задач для команды
+### [DreamTask](https://github.com/goorov2000/project-lab/tree/main/dreams/dreamtask) · трекер задач за 4 часа
 
-Собрал доску с исполнителями, сроками и подзадачами. Проверил, что ответ сервера по предыдущей задаче не стирает черновик комментария в новой карточке.
+Собрал для команды доску с исполнителями, сроками и подзадачами. В эти четыре часа вошли разработка, 8 тестов API и 28 браузерных проверок. Проверил, что ответ сервера по предыдущей задаче не стирает черновик комментария в новой карточке.
 
 <a href="https://raw.githubusercontent.com/goorov2000/project-lab/main/dreams/dreamtask/board.png"><img src="https://raw.githubusercontent.com/goorov2000/project-lab/main/dreams/dreamtask/board.png" width="100%" alt="Доска проекта, четыре колонки и открытая задача с комментариями"></a>
 
 <a name="игра"></a>
 
-### [Winter is Coming](https://github.com/goorov2000/project-lab/tree/main/dreams/winter-is-coming) · браузерная игра
+### [Winter is Coming](https://github.com/goorov2000/project-lab/tree/main/dreams/winter-is-coming) · браузерная игра за 4 часа
 
-На игровом движке Phaser собрал 2D-аркаду по мотивам Севера из «Игры престолов». После первого прохождения переделал выбор героя, соединил лес, заставу и поле у Стены в одну панораму и доработал анимацию всадника.
+На игровом движке Phaser собрал 2D-аркаду по мотивам Севера из «Игры престолов». Первую версию подготовил за два часа с небольшим. За оставшееся время переделал выбор героя, соединил локации в одну панораму и доработал анимацию всадника.
 
 <a href="https://raw.githubusercontent.com/goorov2000/project-lab/main/dreams/winter-is-coming/winter-menu.png"><img width="49%" src="https://raw.githubusercontent.com/goorov2000/project-lab/main/dreams/winter-is-coming/winter-menu.png" alt="Выбор героя в Winter is Coming"></a>
 <a href="https://raw.githubusercontent.com/goorov2000/project-lab/main/dreams/winter-is-coming/knight-cart-swing.webp"><img width="49%" src="https://raw.githubusercontent.com/goorov2000/project-lab/main/dreams/winter-is-coming/knight-cart-swing.webp" alt="Рыцарь у обгоревшей телеги на заставе"></a>
