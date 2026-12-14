@@ -1,46 +1,90 @@
 # Григорий Говоров
 
-**Инженер по AI-автоматизации** · [Telegram](https://t.me/troechkin) · [goorov2000@gmail.com](mailto:goorov2000@gmail.com)
+**Инженер по AI-автоматизации** · [Витрина в PDF](https://raw.githubusercontent.com/goorov2000/goorov2000/main/portfolio.pdf) · [Telegram](https://t.me/troechkin) · [Почта](mailto:goorov2000@gmail.com)
 
-Создаю приложения и AI-агентов для бизнеса. С будущими пользователями разбираю, как они работают и что хотят изменить. Проектирую решение, веду разработку с Claude Code и Codex, проверяю результат и отвечаю за запуск.
-
-Пришёл из операционного управления. Два года руководил продажами бренда одежды на Wildberries и Ozon. Настроил учёт поставок и остатков в Google Sheets, затем спроектировал общую систему для менеджеров. Коллега подключила данные по API, и команда стала получать ежедневные сводки по воронке продаж.
+Разрабатываю приложения и AI-агентов с Claude Code и Codex. Сам собираю требования, проектирую решение, проверяю его с пользователями и отвечаю за запуск. До этого два года руководил продажами бренда одежды на Wildberries и Ozon.
 
 ## Проекты
 
-<a href="https://github.com/goorov2000/wfm-showcase"><img src="images/shifts.png" width="49%" alt="График ресторана. В пятницу в баре нужна замена"></a>
-<a href="https://github.com/goorov2000/content-factory-showcase"><img src="images/scenarios.png" width="49%" alt="Content Factory. Очередь сценариев и этапы подготовки роликов"></a>
+[Графики смен](#смены) · [Content Factory](#сценарии) · [CoFounder](#наставник) · [_blank](#одежда) · [Бронирование](#календари) · [Прототипы](#прототипы)
 
-*На обоих экранах демонстрационные данные.*
+<a name="смены"></a>
 
 ### [Графики смен в Telegram](https://github.com/goorov2000/wfm-showcase) · два ресторана
 
-Замдиректора попросил автоматизировать таблицу. Он вручную переносил пожелания из чата в Excel. Я предложил, разработал и запустил мини-приложение, где сотрудники сами отмечают пожелания, а руководитель видит, на какие смены не хватает людей.
+Замдиректора переносил пожелания сотрудников из чата в Excel. Я предложил, разработал и запустил мини-приложение для телефона. На экранах сотрудник выбирает смену, руководитель замечает нехватку людей в пятницу, добавляет замену и публикует график.
 
-К 1 декабря 2026 года в первом ресторане опубликовали графики **минимум на 14 недель**. Когда подключили второй ресторан, за 47 минут пожелания отправили **11 из 12 сотрудников**. [Посмотреть демо за 23 секунды](https://github.com/goorov2000/wfm-showcase#демо-за-23-секунды)
+<a href="https://raw.githubusercontent.com/goorov2000/goorov2000/main/images/wfm-03-preference.png"><img src="images/wfm-03-preference.png" width="24%" alt="Сотрудник выбирает смену до закрытия в четверг"></a>
+<a href="https://raw.githubusercontent.com/goorov2000/goorov2000/main/images/wfm-04-grid.png"><img src="images/wfm-04-grid.png" width="24%" alt="В пятницу в зале два человека из трёх"></a>
+<a href="https://raw.githubusercontent.com/goorov2000/goorov2000/main/images/wfm-06-filled.png"><img src="images/wfm-06-filled.png" width="24%" alt="Руководитель указывает, кто выйдет на замену и в какое время"></a>
+<a href="https://raw.githubusercontent.com/goorov2000/goorov2000/main/images/wfm-09-published.png"><img src="images/wfm-09-published.png" width="24%" alt="График на неделю опубликован, команда получит уведомление"></a>
+
+[Демо за 23 секунды](https://github.com/goorov2000/wfm-showcase#демо-за-23-секунды) · Имена и смены вымышлены.
+
+К 1 декабря 2026 года первый ресторан опубликовал графики **минимум на 14 недель**. Во втором за первые 47 минут пожелания отправили **11 из 12 сотрудников**.
+
+<a name="сценарии"></a>
 
 ### [Content Factory](https://github.com/goorov2000/content-factory-showcase) · сценарии коротких видео
 
-Для бренда одежды JE LA PECHE собрал конвейер из 12 AI-агентов. Они находят повторяющиеся приёмы в роликах и по ним пишут сценарии. Если примеров мало, система указывает, каких данных не хватает. Выбор сценария для съёмки оставил за человеком.
+Для бренда одежды JE LA PECHE я собрал конвейер из 12 AI-агентов. Они находят повторяющиеся приёмы в роликах и готовят сценарии. Слева видны этапы обработки. Справа продюсер может открыть сценарий и проверить план съёмки по секундам.
 
-К 29 июля 2026 года система собрала **4 588 роликов** и подготовила **87 сценариев**. Съёмки и публикации через систему не запускали. [Как выглядит сценарий с хронометражем](https://github.com/goorov2000/content-factory-showcase#сценарии-в-интерфейсе)
+<a href="https://raw.githubusercontent.com/goorov2000/content-factory-showcase/main/docs/images/dashboard-overview.png"><img width="49%" src="https://raw.githubusercontent.com/goorov2000/content-factory-showcase/main/docs/images/dashboard-overview.png" alt="Обзор Content Factory с этапами обработки роликов и очередью сценариев"></a>
+<a href="https://raw.githubusercontent.com/goorov2000/content-factory-showcase/main/docs/images/dashboard-briefs.png"><img width="49%" src="https://raw.githubusercontent.com/goorov2000/content-factory-showcase/main/docs/images/dashboard-briefs.png" alt="Сценарий с хронометражем, текстом и указаниями для съёмки"></a>
 
-### [CoFounder](https://github.com/goorov2000/cofounder) · AI-наставник для предпринимателя
+[К 29 июля 2026 года](https://github.com/goorov2000/content-factory-showcase#результаты) система собрала **4 588 роликов** и подготовила **87 сценариев**. На экранах более поздний срез от 28 сентября. Съёмки и публикации через систему не запускали.
 
-Собрал исследовательский прототип, который помогает выбрать аудиторию, найти конкурентов и составить бриф на разработку. Через OpenAI API подключил поиск по открытым источникам. Добавил память проекта и отдельную проверку брифа с помощью AI. [Девять экранов на примере сервиса для кофейни](https://github.com/goorov2000/cofounder/blob/main/docs/screenshots/README.md)
+<a name="наставник"></a>
+
+### [CoFounder](https://github.com/goorov2000/cofounder) · прототип AI-наставника
+
+Помощник ведёт предпринимателя от идеи до брифа на разработку. Я подключил поиск по открытым источникам, добавил память проекта и проверку брифа. На примере сервиса для кофейни видно, как сравниваются конкуренты и что попадает в требования.
+
+<a href="https://raw.githubusercontent.com/goorov2000/cofounder/main/docs/screenshots/04-smenalight-competitors-dark.png"><img src="https://raw.githubusercontent.com/goorov2000/cofounder/main/docs/screenshots/04-smenalight-competitors-dark.png" width="49%" alt="Сравнение конкурентов для учебного проекта СменаЛайт со ссылками на источники"></a>
+<a href="https://raw.githubusercontent.com/goorov2000/cofounder/main/docs/screenshots/05-smenalight-brief.png"><img src="https://raw.githubusercontent.com/goorov2000/cofounder/main/docs/screenshots/05-smenalight-brief.png" width="49%" alt="Бриф для разработки первой версии сервиса согласования смен"></a>
+
+[Все девять экранов CoFounder](https://github.com/goorov2000/cofounder/blob/main/docs/screenshots/README.md) · [Презентация проекта](https://github.com/goorov2000/cofounder/blob/main/docs/presentation/CoFounder-Govorov-2026-11-17.pdf)
+
+<a name="одежда"></a>
 
 ### [_blank](https://github.com/goorov2000/blank-showcase) · AI-консультант по пошиву одежды
 
-Человек описывает вещь, а консультант уточняет силуэт, показывает ткани и собирает карту изделия. Я подключил Claude API и подготовил [32 синтетических сценария для проверки диалогов](https://github.com/goorov2000/blank-showcase/blob/main/docs/evaluation.md). В октябре 2026 года развернул сервис и передал заказчику.
+Покупатель описывает вещь, консультант уточняет силуэт, показывает ткани и собирает карту изделия. Я подключил Claude API, подготовил [32 синтетических сценария проверки диалогов](https://github.com/goorov2000/blank-showcase/blob/main/docs/evaluation.md) и в октябре 2026 года передал сервис заказчику.
 
-### [Скрейпер сервисов бронирования](https://github.com/goorov2000/booking-occupancy-probes) · доступность и цены
+<a href="https://raw.githubusercontent.com/goorov2000/blank-showcase/main/docs/images/expert-mobile.png"><img src="https://raw.githubusercontent.com/goorov2000/blank-showcase/main/docs/images/expert-mobile.png" width="22%" alt="Выбор ткани с телефона в демонстрационном диалоге"></a>
+<a href="https://raw.githubusercontent.com/goorov2000/blank-showcase/main/docs/images/expert-desktop.png"><img src="https://raw.githubusercontent.com/goorov2000/blank-showcase/main/docs/images/expert-desktop.png" width="76%" alt="На большом экране рядом с диалогом открыты образцы тканей и карта вещи"></a>
 
-Для исследования рынка загородного отдыха я собрал AI-агента, который проверял календари в браузере. Регулярный сбор цен и свободных дат перенёс в Python. Подключил **10 модулей бронирования**, включая TravelLine и Bnovo. 4 сентября 2026 года проверка 58 объектов заняла 53 минуты. В [отчёте о сезонности](https://github.com/goorov2000/booking-occupancy-probes/blob/main/docs/images/units-report.png) учитываю, что дату мог закрыть сам владелец.
+<a name="календари"></a>
+
+### [Скрейпер сервисов бронирования](https://github.com/goorov2000/booking-occupancy-probes) · цены и свободные даты
+
+Я перенёс регулярную проверку календарей из браузера в Python. Скрипт собирает цены и свободные даты из **10 модулей бронирования**, включая TravelLine и Bnovo. 4 сентября 2026 года проверка 58 объектов заняла 53 минуты.
+
+<p align="center">
+<a href="https://raw.githubusercontent.com/goorov2000/booking-occupancy-probes/main/docs/images/units-report.png"><img width="78%" src="https://raw.githubusercontent.com/goorov2000/booking-occupancy-probes/main/docs/images/units-report.png" alt="Демонстрационный отчёт с разбивкой по категориям размещения и сезонности"></a>
+</p>
+
+[Как читать отчёт](https://github.com/goorov2000/booking-occupancy-probes#как-читать-отчёт) · На экране пример с вымышленными глэмпингами. Закрытая дата может означать бронь или блокировку владельцем.
 
 ## Прототипы
 
-- **[Прибор](https://github.com/goorov2000/souz-pribor-ai) · AI-помощник редактора.** Готовит черновик карточки из технического паспорта и показывает редактору, каких характеристик не хватает.
-- **[DreamTask](https://github.com/goorov2000/project-lab/tree/main/dreams/dreamtask) · трекер задач.** Участник команды может перенести задачу со всеми подзадачами. Проверил, что запоздалый ответ сервера не стирает черновик в новой карточке.
-- **[North of Warmth](https://github.com/goorov2000/project-lab/tree/main/dreams/north-of-warmth) · браузерная игра.** На снежном перевале проверил, как прыжки и наклон фургона влияют на дальность поездки при одинаковом запасе топлива.
+### [Прибор](https://github.com/goorov2000/souz-pribor-ai) · AI-помощник редактора
 
-[Все прототипы и разборы решений](https://github.com/goorov2000/project-lab) · [Каталог, заявки и сверка остатков в 1С](https://github.com/goorov2000/project-lab/tree/main/everest)
+Я сделал помощника, который готовит карточки приборов по техническим данным. Слева редактор получил черновик карточки манометра. Справа данных мало, поэтому помощник показывает, что нужно уточнить у поставщика.
+
+<a href="https://raw.githubusercontent.com/goorov2000/souz-pribor-ai/main/docs/screenshots/overview.png"><img src="https://raw.githubusercontent.com/goorov2000/souz-pribor-ai/main/docs/screenshots/overview.png" width="49%" alt="Слева характеристики манометра, справа черновик карточки"></a>
+<a href="https://raw.githubusercontent.com/goorov2000/souz-pribor-ai/main/docs/screenshots/needs-data.png"><img src="https://raw.githubusercontent.com/goorov2000/souz-pribor-ai/main/docs/screenshots/needs-data.png" width="49%" alt="Помощник объясняет, какие сведения нужно уточнить"></a>
+
+### [DreamTask](https://github.com/goorov2000/project-lab/tree/main/dreams/dreamtask) · трекер задач для команды
+
+Собрал доску с исполнителями, сроками и подзадачами. Проверил, что ответ сервера по предыдущей задаче не стирает черновик комментария в новой карточке.
+
+<a href="https://raw.githubusercontent.com/goorov2000/project-lab/main/dreams/dreamtask/board.png"><img src="https://raw.githubusercontent.com/goorov2000/project-lab/main/dreams/dreamtask/board.png" width="100%" alt="Доска проекта, четыре колонки и открытая задача с комментариями"></a>
+
+### [North of Warmth](https://github.com/goorov2000/project-lab/tree/main/dreams/north-of-warmth) · браузерная игра
+
+Сделал три маршрута и гараж для улучшения фургона. На перевале сравнил два заезда с одинаковым запасом топлива. Если держать газ, фургон останавливается до финиша. С прыжками и поправкой на ветер он проходит все 520 метров.
+
+<a href="https://raw.githubusercontent.com/goorov2000/project-lab/main/dreams/north-of-warmth/gameplay.png"><img src="https://raw.githubusercontent.com/goorov2000/project-lab/main/dreams/north-of-warmth/gameplay.png" width="100%" alt="Фургон перед препятствием на горном участке зимней трассы"></a>
+
+[Другие прототипы и разборы](https://github.com/goorov2000/project-lab) · [Каталог, заявки и сверка остатков в 1С](https://github.com/goorov2000/project-lab/tree/main/everest) · [К началу](#проекты)
